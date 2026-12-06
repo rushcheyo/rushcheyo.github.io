@@ -1,10 +1,10 @@
-var CACHE_NAME = "xiaoyu-me-20261126073932";
+var CACHE_NAME = "xiaoyu-me-20261206070845";
 
 self.addEventListener("install", function(e) {
   e.waitUntil(
     caches.open(CACHE_NAME).then(function(cache) {
       return cache.addAll([
-        "/blog/css/pixyll.css?202611260739",
+        "/blog/css/pixyll.css?202612060708",
         "/blog/"
       ]);
     })
